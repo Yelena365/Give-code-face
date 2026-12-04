@@ -38,6 +38,7 @@ Testing
 All five test cases were tested successfully in the Python and the web app.
 
 
+
 Reflection
 
 Creating this project helped me understand how python logic can be used in a web application. The web app preserved the original grading calculations, score validation and pass or fail decisions. The bigest difference was the visual presentation. Lovable added colors, illustrations, and interactive elements without changing the grading rules. The results aligned with my Python program during testing. I leraned that AI can help improve how users interact with a program, but i still need to understand and check the logic myself.  I designed the app to be simple, welcoming, and easy for university students to use.
