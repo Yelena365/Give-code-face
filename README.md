@@ -13,14 +13,20 @@ The Grade Checker is a Python program that accepts three course scores, calculat
 How to Run the Python Program
 
 1-Make sure Python is installed.
+
 2-Download main.py.
+
 3-Open a terminal in the folder containing the file.
+
 4-Run: 
+
 python main.py
 
 
 Live Web Application
 https://grade-glow-average-check.lovable.app
+
+
 
 
 Testing
